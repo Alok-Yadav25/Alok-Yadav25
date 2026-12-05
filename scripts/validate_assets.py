@@ -74,7 +74,7 @@ def validate(root=ROOT):
     for p in config['engineeringProjects']:
         if parser.links.count(p['repository'])!=1:errors.append(f'{p["id"]}: expected one clickable repository card')
     for anchor in ['live-products','engineering-showcase']:
-        if '#'+anchor not in parser.links:errors.append('Missing native navigation: '+anchor)
+        if '#user-content-'+anchor not in parser.links:errors.append('Missing native navigation: '+anchor)
         if not re.search(r'^## '+anchor.replace('-',' ')+r'$',readme,re.M|re.I):errors.append('Missing semantic heading: '+anchor)
     files=sorted((root/'assets/profile').rglob('*.svg'))
     if len(files)!=68:errors.append(f'Expected 68 theme/responsive SVG assets, found {len(files)}')

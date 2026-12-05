@@ -4,8 +4,8 @@ $hero
 
 <p align="center">
   <strong><a href="$portfolio">Explore my portfolio ↗</a></strong> &nbsp; | &nbsp;
-  <a href="#live-products">Live products</a> &nbsp; | &nbsp;
-  <a href="#engineering-showcase">Engineering showcase</a> &nbsp; | &nbsp;
+  <a href="#user-content-live-products">Live products</a> &nbsp; | &nbsp;
+  <a href="#user-content-engineering-showcase">Engineering showcase</a> &nbsp; | &nbsp;
   <a href="$linkedin">LinkedIn</a> &nbsp; | &nbsp;
   <a href="mailto:$email">Contact</a>
 </p>

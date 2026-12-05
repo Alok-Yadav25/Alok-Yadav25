@@ -38,7 +38,7 @@ class ProfileTests(unittest.TestCase):
 
     def test_primary_cta_and_native_navigation(self):
         self.assertEqual(2,self.parser.links.count(self.config['identity']['portfolio']))
-        for anchor in ['#live-products','#engineering-showcase']:self.assertIn(anchor,self.parser.links)
+        for anchor in ['#user-content-live-products','#user-content-engineering-showcase']:self.assertIn(anchor,self.parser.links)
 
     def test_removed_content_absent(self):
         self.assertIsNone(FORBIDDEN_CONTENT.search(self.readme))

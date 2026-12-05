@@ -11,7 +11,7 @@ const renderedPath=args.includes('--markdown-html')?args[args.indexOf('--markdow
 const rendered=await fs.readFile(renderedPath,'utf8');
 // The Markdown API omits the heading permalinks added by GitHub's page renderer.
 // Emulate these known, plain-ASCII heading IDs for the local review only.
-const withHeadingIds=rendered.replace(/<h2([^>]*)>([^<]+)<\/h2>/g,(_,attrs,label)=>`<h2${attrs} id="${label.toLowerCase().trim().replaceAll(' ','-')}">${label}</h2>`);
+const withHeadingIds=rendered.replace(/<h2([^>]*)>([^<]+)<\/h2>/g,(_,attrs,label)=>`<h2${attrs} id="user-content-${label.toLowerCase().trim().replaceAll(' ','-')}">${label}</h2>`);
 const config=JSON.parse(await fs.readFile(path.join(root,'profile.config.json'),'utf8'));
 await fs.mkdir(qa,{recursive:true});await fs.mkdir(path.join(root,'docs/previews'),{recursive:true});
 const browser=await chromium.launch({headless:true});
@@ -61,7 +61,7 @@ try{
     const img=data.images.find(i=>i.alt.startsWith(project.title+' —'));
     if(!img||img.href!==(project.website??project.repository))failures.push(`${theme}/${width}: broken card link ${project.id}`);
    }
-   for(const anchor of ['live-products','engineering-showcase'])if(!data.anchors.includes(anchor))failures.push('Missing local heading anchor '+anchor);
+   for(const anchor of ['user-content-live-products','user-content-engineering-showcase'])if(!data.anchors.includes(anchor))failures.push('Missing local heading anchor '+anchor);
    if(!data.images[0].src.includes(`-${theme}.svg`))failures.push(`${theme}/${width}: theme selection`);
    const screenshot=path.join(qa,`github-${width}-${theme}.png`);
    await previewPage.setViewportSize({width,height:1000});
