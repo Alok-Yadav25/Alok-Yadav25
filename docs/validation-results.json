@@ -66,7 +66,7 @@
       "attempts": 1
     },
     {
-      "url": "https://github.com/Alok-Yadav25/Pulse",
+      "url": "https://github.com/Alok-Yadav25/ORBIT",
       "status": 200,
       "result": "pass",
       "attempts": 1
@@ -190,5 +190,12 @@
     "snapshot": "data/contributions.json",
     "variants": 2,
     "testsPassed": 25
+  },
+  "showcaseUpdate": {
+    "date": "2026-12-05",
+    "replacement": "ORBIT replaces Pulse in the fifth engineering slot",
+    "repository": "https://github.com/Alok-Yadav25/ORBIT",
+    "unitTestsPassed": 25,
+    "layoutCasesPassed": 12
   }
 }

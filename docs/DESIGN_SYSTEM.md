@@ -34,11 +34,11 @@ preserve essential information. Nothing requests remote fonts.
 | Engineering | DevPilot | Investigation, a bounded patch and verification stages |
 | Engineering | VEIL | Offset image planes and concealed pixel patterns |
 | Engineering | NEXUS | Connected evidence nodes and an orbital knowledge motif |
-| Engineering | Pulse | An illustrative telemetry trace with no invented metrics |
+| Engineering | ORBIT | A globe, orbital paths and satellite markers representing educational orbital models |
 
 The first collection has four individually linked deployment cards. The second
 has five individually linked public repository cards: a full-width REVIVA panel,
-then DevPilot / VEIL and NEXUS / Pulse. Cards wrap naturally; no README grid CSS
+then DevPilot / VEIL and NEXUS / ORBIT. Cards wrap naturally; no README grid CSS
 is used. Both collections remain visible without expandable sections.
 
 The nine drawings are conceptual illustrations, not application screenshots or

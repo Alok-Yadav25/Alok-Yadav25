@@ -36,7 +36,7 @@ class AssetTests(unittest.TestCase):
 
     def test_readme_preserves_essential_text_without_svg(self):
         value=self.files[Path('README.md')]
-        for name in ['Alok Kumar Yadav','AI/ML Engineer','CODEATLAS','AUTOMATA','GENESIS','Reversed','REVIVA','DevPilot','VEIL','NEXUS','Pulse']:
+        for name in ['Alok Kumar Yadav','AI/ML Engineer','CODEATLAS','AUTOMATA','GENESIS','Reversed','REVIVA','DevPilot','VEIL','NEXUS','ORBIT']:
             self.assertIn(name,value)
 
 

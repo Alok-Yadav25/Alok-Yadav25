@@ -33,7 +33,7 @@ $liveGallery
 
 $engineeringHeading
 
-Selected engineering projects exploring machine learning reliability, agentic software, connected knowledge, privacy and observability.
+Selected engineering projects exploring machine learning reliability, agentic software, connected knowledge, privacy and orbital science.
 
 $engineeringGallery
 

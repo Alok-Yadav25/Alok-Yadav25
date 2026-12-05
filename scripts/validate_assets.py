@@ -13,7 +13,7 @@ from urllib.parse import urlsplit
 ROOT=Path(__file__).resolve().parents[1]
 NS='{http://www.w3.org/2000/svg}'
 LIVE_IDS=['codeatlas','automata','genesis','reversed']
-ENGINEERING_IDS=['reviva','devpilot','veil','nexus','pulse']
+ENGINEERING_IDS=['reviva','devpilot','veil','nexus','orbit']
 FORBIDDEN_REPOS=re.compile(r'https?://(?:github\.com|raw\.githubusercontent\.com)/Alok-Yadav25/(?:CODEATLAS|AUTOMATA|GENESIS|Reversed)(?:[/\s"#?]|$)',re.I)
 FORBIDDEN_CONTENT=re.compile(r'currently building|current.project status|contribution landscape|contribution skyline|github signal|shields\.io|streak|komarev|readme-typing|github-readme-activity',re.I)
 SECRET=re.compile(r'(?:gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|sk-[A-Za-z0-9]{24,}|-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----)')

@@ -73,7 +73,7 @@ A collection of deployed products exploring intelligence, automation and new way
     <img src="./assets/profile/sections/engineering-heading-dark.svg" width="100%" alt="02 / ENGINEERING SHOWCASE — Systems, in depth." />
   </picture>
 
-Selected engineering projects exploring machine learning reliability, agentic software, connected knowledge, privacy and observability.
+Selected engineering projects exploring machine learning reliability, agentic software, connected knowledge, privacy and orbital science.
 
 <p align="center">
 <a href="https://github.com/Alok-Yadav25/REVIVA" aria-label="REVIVA — Explore repository"><picture>
@@ -100,11 +100,11 @@ Selected engineering projects exploring machine learning reliability, agentic so
     <source media="(prefers-color-scheme: light)" srcset="./assets/profile/engineering/nexus-light.svg" />
     <img src="./assets/profile/engineering/nexus-dark.svg" width="420" alt="NEXUS — Knowledge is more than information. It is connection. An evidence-first knowledge platform connecting topic discovery, graph-based exploration, interactive scientific models and human-reviewed AI research. Explore repository. Stack: Next.js, Spring Boot, FastAPI, LangGraph, Neo4j, Qdrant." />
   </picture></a>
-  <a href="https://github.com/Alok-Yadav25/Pulse" aria-label="Pulse — Explore repository"><picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/profile/engineering/pulse-mobile-light.svg" />
-    <source media="(max-width: 600px)" srcset="./assets/profile/engineering/pulse-mobile-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/profile/engineering/pulse-light.svg" />
-    <img src="./assets/profile/engineering/pulse-dark.svg" width="420" alt="Pulse — Every signal. One extraordinary view. A website observability platform combining uptime monitoring, performance measurements, incident tracking and privacy-conscious visitor analytics. Explore repository. Stack: React, TypeScript, FastAPI, PostgreSQL." />
+  <a href="https://github.com/Alok-Yadav25/ORBIT" aria-label="ORBIT — Explore repository"><picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/profile/engineering/orbit-mobile-light.svg" />
+    <source media="(max-width: 600px)" srcset="./assets/profile/engineering/orbit-mobile-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile/engineering/orbit-light.svg" />
+    <img src="./assets/profile/engineering/orbit-dark.svg" width="420" alt="ORBIT — Beyond the atmosphere. Into the intelligence of space. An educational space-debris workstation combining 3D orbit visualization, SGP4 propagation, debris analytics and close-approach analysis. Explore repository. Stack: Next.js, FastAPI, CesiumJS, SGP4, PostgreSQL." />
   </picture></a>
 </p>
 

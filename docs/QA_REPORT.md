@@ -92,3 +92,13 @@ authorized daily workflow refreshes only the calendar snapshot and two SVGs.
 Local regression coverage increases to 25 tests, including zero activity,
 actual daily counts, duplicate dates and corrupt-total rejection. The panel
 uses no source-repository metadata and exposes no credentials.
+
+## ORBIT showcase replacement — 5 December 2026
+
+At the user's request, ORBIT replaces Pulse in the fifth engineering position.
+Four new responsive/theme SVGs show a globe and orbital paths. The description
+and technology list come from the public ORBIT README and identify the project
+as educational. No live-radar or operational collision-avoidance claim is made.
+The retired Pulse card assets are removed. All 25 tests, 11 public links and
+12 browser layout cases passed after the replacement. The dynamic contribution
+calendar remains at the end.

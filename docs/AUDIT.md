@@ -29,10 +29,13 @@ simulation, model promotion or workflow execution was started.
 | Reversed | Public landing and browser sandbox; private live Groq runs need owner authentication. The card describes recording, branching and comparison, without promising public private-run access. |
 
 Public engineering repositories were confirmed for REVIVA, DevPilot, VEIL,
-NEXUS and Pulse. Their copy is based on their documented implementation.
+NEXUS and ORBIT. Their copy is based on their documented implementation.
 REVIVA's curves in the profile are expressly illustrative, not measured model
 improvement. DevPilot describes patches for human review, not general repair
-success. Pulse has no fabricated uptime or traffic figures.
+success. ORBIT is an educational orbital-mechanics workstation: propagated
+positions are model estimates, and the public demo begins with labeled fixture
+objects. Its card does not imply live radar data or operational collision
+avoidance. The public ORBIT README was reviewed for this replacement.
 
 The toolkit is supported by the reviewed project material and portfolio:
 Python/PyTorch/computer vision in the portfolio and earlier ML projects;

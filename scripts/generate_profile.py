@@ -225,13 +225,21 @@ def artwork(kind,accent,t):
             if i==3:
                 b+=f'<ellipse cx="{x}" cy="{y}" rx="34" ry="18" fill="none" stroke="{accent}" opacity=".4" transform="rotate(-30 {x} {y})"/>'
         b+=tx(25,213,'SOURCE → EVIDENCE → CONNECTION',10,t['secondary'],kind='mono')
-    elif kind=='telemetry':
-        b+=rect(35,29,468,165,t['elevated'],12,t['border'])
-        for y in [60,98,136,174]:b+=line(50,y,486,y,t['border'],.5)
-        for x in [105,185,265,345,425]:b+=line(x,44,x,178,t['border'],.35)
-        d='M50 116H92L110 103L128 131L150 72L173 155L195 112H241L264 95L283 125L306 82L326 139L344 115H388L412 105L431 121L454 99L485 113'
-        b+=path(d,accent,2,.36)+signal(d,accent)
-        b+=tx(44,213,'AVAILABILITY / PERFORMANCE / INCIDENTS',10,t['secondary'],kind='mono')
+    elif kind=='orbital-science':
+        b+=circle(270,104,58,blend(t['elevated'],accent,.15))
+        b+=f'<circle cx="270" cy="104" r="58" fill="none" stroke="{accent}" opacity=".7"/>'
+        for ry in [18,39]:
+            b+=f'<ellipse cx="270" cy="104" rx="58" ry="{ry}" fill="none" stroke="{accent}" opacity=".25"/>'
+        for rx in [21,43]:
+            b+=f'<ellipse cx="270" cy="104" rx="{rx}" ry="58" fill="none" stroke="{accent}" opacity=".25"/>'
+        for angle,rx,ry in [(-24,198,55),(35,151,72),(-66,128,48)]:
+            b+=f'<ellipse cx="270" cy="104" rx="{rx}" ry="{ry}" fill="none" stroke="{accent}" opacity=".48" transform="rotate({angle} 270 104)"/>'
+        b+=f'<ellipse cx="270" cy="104" rx="198" ry="55" fill="none" stroke="{accent}" stroke-width="2" class="signal" transform="rotate(-24 270 104)"/>'
+        for x,y in [(109,152),(402,48),(331,166)]:
+            b+=rect(x-4,y-4,8,8,accent,1)+line(x-14,y,x-6,y,accent,.8,3)+line(x+6,y,x+14,y,accent,.8,3)
+        for x,y in [(59,55),(478,143),(155,24),(426,190)]:
+            b+=circle(x,y,1.4,t['secondary'],.65)
+        b+=tx(45,218,'ORBITAL MODELS / EDUCATIONAL STUDY',10,t['secondary'],kind='mono')
     else: raise ValueError(f'Unknown artwork: {kind}')
     return b
 
