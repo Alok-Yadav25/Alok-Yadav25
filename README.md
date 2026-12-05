@@ -1,98 +1,162 @@
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="./assets/profile/hero-mobile.svg" />
-    <img src="./assets/profile/hero.svg" width="100%" alt="Alok Yadav — Intelligence, engineered. AI and ML systems, full-stack products, and thoughtful interfaces. Open to opportunities." />
-  </picture>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Alok-Yadav25?tab=repositories">Explore my work</a> &nbsp; / &nbsp;
-  <a href="https://linkedin.com/in/AlokYadav2500">LinkedIn</a> &nbsp; / &nbsp;
-  <a href="mailto:ay252003@gmail.com">Get in touch</a>
-</p>
-
-<br />
-
-### A little context
-
-I build **AI-powered products from model to interface** — connecting machine learning, reliable APIs, and carefully designed experiences. My work spans code intelligence, observability, computer vision, and privacy tooling.
-
-Currently building **[Pulse](https://github.com/Alok-Yadav25/Pulse)** and **[DevPilot](https://github.com/Alok-Yadav25/DevPilot)**. Going deeper into LLM evaluation, RAG, and production AI systems. Open to **AI/ML engineering opportunities** and ambitious technical collaborations.
-
-<br />
-
-### Selected work
-
-Four projects at the intersection of useful intelligence and product craft. Each card opens the source.
-
-<p align="center">
-  <a href="https://github.com/Alok-Yadav25/Pulse"><img src="./assets/profile/pulse.svg" width="420" alt="Pulse — website uptime, performance, and visitor analytics. React, TypeScript, FastAPI. Open source code." /></a>
-  <a href="https://github.com/Alok-Yadav25/DevPilot"><img src="./assets/profile/devpilot.svg" width="420" alt="DevPilot — AI-assisted Python debugging with test evidence and human patch review. Python, LangGraph, Groq. Open source code." /></a>
-  <br />
-  <a href="https://github.com/Alok-Yadav25/VEIL"><img src="./assets/profile/veil.svg" width="420" alt="VEIL — encrypted payloads concealed in images. Java, Spring Boot, React. Open source code." /></a>
-  <a href="https://github.com/Alok-Yadav25/Codelens"><img src="./assets/profile/codelens.svg" width="420" alt="CodeLens — model-assisted code reviews and contextual suggestions. PyTorch, CodeBERT, FastAPI. Open source code." /></a>
-</p>
-
-<p align="center">
-  <a href="https://devpilot-alokyadav25.pages.dev">Try DevPilot ↗</a> &nbsp; · &nbsp;
-  <a href="https://veil-20l2.onrender.com">Explore VEIL ↗</a> &nbsp; · &nbsp;
-  <a href="https://github.com/Alok-Yadav25?tab=repositories">All repositories ↗</a>
-</p>
-
-<details>
-  <summary><strong>More experiments & earlier work</strong></summary>
-
-  <br />
-
-  | Project | Exploration |
-  | :--- | :--- |
-  | [Suraksha Setu](https://github.com/Alok-Yadav25/Fake-bank-apk-detection) | Suspicious banking APK detection using static analysis and machine learning. |
-  | [Stock Price Predictor](https://github.com/Alok-Yadav25/Stock-prediction-using-LSTM) | Time-series forecasting with LSTMs and market data. |
-  | [Lane Detection](https://github.com/Alok-Yadav25/lane-detection-cv) | Computer vision for road lane identification in images and video. |
-  | [Stocky](https://github.com/Alok-Yadav25/Stocky) | A modern market intelligence dashboard for stocks, charts, and portfolios. |
-
-</details>
-
-<br />
-
-### Open source contributions
-
-Active contributor to production machine learning libraries, developer tooling, and algorithmic foundations:
-
-| Repository | Domain | Contribution | Status |
-| :--- | :--- | :--- | :--- |
-| **[scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn)** | ML / Core | Fixed non-numeric array attributes handling in `move_estimator_to` ([#35481](https://github.com/scikit-learn/scikit-learn/pull/35481)) | `Open` · CI Passing |
-| **[TheAlgorithms/Python](https://github.com/TheAlgorithms/Python)** | Algorithms / Math | Implemented Woodall numbers generation & primality testing ([#15777](https://github.com/TheAlgorithms/Python/pull/15777)) | `Open` · Tests Passing |
-| **[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)** | AI Agents / LangGraph | Added LinkedIn to planner source capabilities for `how_to` intent ([#1545](https://github.com/mvanhorn/last30days-skill/pull/1545)) | `Merged` 🎉 |
-| **[camunda/camunda](https://github.com/camunda/camunda)** | Workflow & Orchestration | Improved German translation for Tasklist empty state and follow-up dates ([#70411](https://github.com/camunda/camunda/pull/70411)) | `Open` |
-| **[JabRef/jabref](https://github.com/JabRef/jabref)** | Java / Tooling | Added syntax error warning dialog on bibliographic data import ([#17881](https://github.com/JabRef/jabref/pull/17881)) | `Open` · All Checks Passing |
-| **[freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** | Web Curriculum | Curriculum typo fix & maintainer triage ([#71751](https://github.com/freeCodeCamp/freeCodeCamp/issues/71751), [#71752](https://github.com/freeCodeCamp/freeCodeCamp/pull/71752)) | `Triaged` |
-| **[sudheerj/reactjs-interview-questions](https://github.com/sudheerj/reactjs-interview-questions)** | React / Docs | Documented question numbering mismatch and duplicate entries ([#416](https://github.com/sudheerj/reactjs-interview-questions/issues/416)) | `Open` |
-
-<br />
-
-### Tools of the trade
+<!-- Generated from profile.config.json by scripts/generate_profile.py. -->
 
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/profile/toolkit-mobile.svg" />
-  <img src="./assets/profile/toolkit.svg" width="100%" alt="Intelligence: Python, PyTorch, scikit-learn, LLMs, RAG, computer vision. Product: React, Next.js, TypeScript, Tailwind CSS, Motion. Systems: FastAPI, Spring Boot, PostgreSQL, Docker, Git." />
-</picture>
-
-<br />
-
-### Small steps, compounding
-
-A year of building, rendered as an isometric skyline. Every block represents a day; its height reflects real contributions.
-
-<a href="https://github.com/Alok-Yadav25?tab=overview"><img src="./assets/profile/contributions.svg" width="100%" alt="Animated 3D contribution skyline generated from Alok's actual GitHub activity. Includes total contributions, active days, best day, and longest streak." /></a>
-
-<p align="center"><sub>Refreshed daily with GitHub Actions · Custom SVGs · Motion respects reduced-motion preferences</sub></p>
-
-<br />
-
-<a href="mailto:ay252003@gmail.com"><img src="./assets/profile/connect.svg" width="100%" alt="Let's build what comes next. Open to AI/ML opportunities, thoughtful products, and technical collaborations. Email ay252003@gmail.com." /></a>
+    <source media="(max-width: 1100px) and (prefers-color-scheme: light)" srcset="./assets/profile/hero/hero-mobile-light.svg" />
+    <source media="(max-width: 1100px)" srcset="./assets/profile/hero/hero-mobile-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile/hero/hero-light.svg" />
+    <img src="./assets/profile/hero/hero-dark.svg" width="100%" alt="Alok Kumar Yadav — AI/ML Engineer · Software Developer. Intelligence, engineered. Building intelligent systems, reliable software and thoughtful digital products." />
+  </picture>
 
 <p align="center">
-  <a href="mailto:ay252003@gmail.com">ay252003@gmail.com</a> &nbsp; / &nbsp;
-  <a href="https://linkedin.com/in/AlokYadav2500">Let's connect on LinkedIn ↗</a>
+  <strong><a href="https://alok-kumar-yadav-portfolio.vercel.app/">Explore my portfolio ↗</a></strong> &nbsp; | &nbsp;
+  <a href="#live-products">Live products</a> &nbsp; | &nbsp;
+  <a href="#engineering-showcase">Engineering showcase</a> &nbsp; | &nbsp;
+  <a href="https://linkedin.com/in/AlokYadav2500">LinkedIn</a> &nbsp; | &nbsp;
+  <a href="mailto:ay252003@gmail.com">Contact</a>
+</p>
+
+**Alok Kumar Yadav** · AI/ML Engineer · Software Developer<br />
+Computer Science Engineering · Artificial Intelligence and Machine Learning
+
+From intelligent models to complete software systems, I engineer technology with a focus on reliability, clarity and real-world usefulness.
+
+I build intelligent software where machine learning, reliable systems and thoughtful interfaces meet. My work explores AI agents, developer intelligence, machine learning reliability, knowledge systems and privacy engineering.
+
+<br />
+
+## Live products
+
+<picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/profile/sections/live-heading-mobile-light.svg" />
+    <source media="(max-width: 600px)" srcset="./assets/profile/sections/live-heading-mobile-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile/sections/live-heading-light.svg" />
+    <img src="./assets/profile/sections/live-heading-dark.svg" width="100%" alt="01 / LIVE PRODUCTS — Ideas, shipped." />
+  </picture>
+
+A collection of deployed products exploring intelligence, automation and new ways of interacting with software.
+
+<p align="center">
+<a href="https://codeatlas-xi.vercel.app/" aria-label="CODEATLAS — Explore product"><picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/profile/live-products/codeatlas-mobile-light.svg" />
+    <source media="(max-width: 600px)" srcset="./assets/profile/live-products/codeatlas-mobile-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile/live-products/codeatlas-light.svg" />
+    <img src="./assets/profile/live-products/codeatlas-dark.svg" width="420" alt="CODEATLAS — See the architecture behind the code. An AI-powered codebase intelligence platform that transforms repositories into visual architectures, connected code graphs and evidence-grounded insights. Explore product." />
+  </picture></a>
+  <a href="https://automata-sooty-one.vercel.app/" aria-label="AUTOMATA — Explore product"><picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/profile/live-products/automata-mobile-light.svg" />
+    <source media="(max-width: 600px)" srcset="./assets/profile/live-products/automata-mobile-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile/live-products/automata-light.svg" />
+    <img src="./assets/profile/live-products/automata-dark.svg" width="420" alt="AUTOMATA — Complex workflows, beautifully orchestrated. A visual workflow engineering platform for designing, validating and executing connected automation processes. Explore product." />
+  </picture></a>
+  <a href="https://genesis-alpha-olive.vercel.app/" aria-label="GENESIS — Explore product"><picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/profile/live-products/genesis-mobile-light.svg" />
+    <source media="(max-width: 600px)" srcset="./assets/profile/live-products/genesis-mobile-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile/live-products/genesis-light.svg" />
+    <img src="./assets/profile/live-products/genesis-dark.svg" width="420" alt="GENESIS — Where intelligence becomes a world. An artificial-life research platform exploring autonomous societies, agent behavior and emergent civilizations through simulation. Explore product." />
+  </picture></a>
+  <a href="https://alok-yadav25.github.io/Reversed/" aria-label="Reversed — Explore product"><picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/profile/live-products/reversed-mobile-light.svg" />
+    <source media="(max-width: 600px)" srcset="./assets/profile/live-products/reversed-mobile-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile/live-products/reversed-light.svg" />
+    <img src="./assets/profile/live-products/reversed-dark.svg" width="420" alt="Reversed — Give intelligence a second chance. A time-travel debugging environment for recording, rewinding, branching and comparing AI agent executions. Explore product." />
+  </picture></a>
+</p>
+
+<br />
+
+## Engineering showcase
+
+<picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/profile/sections/engineering-heading-mobile-light.svg" />
+    <source media="(max-width: 600px)" srcset="./assets/profile/sections/engineering-heading-mobile-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile/sections/engineering-heading-light.svg" />
+    <img src="./assets/profile/sections/engineering-heading-dark.svg" width="100%" alt="02 / ENGINEERING SHOWCASE — Systems, in depth." />
+  </picture>
+
+Selected engineering projects exploring machine learning reliability, agentic software, connected knowledge, privacy and observability.
+
+<p align="center">
+<a href="https://github.com/Alok-Yadav25/REVIVA" aria-label="REVIVA — Explore repository"><picture>
+    <source media="(max-width: 1100px) and (prefers-color-scheme: light)" srcset="./assets/profile/engineering/reviva-mobile-light.svg" />
+    <source media="(max-width: 1100px)" srcset="./assets/profile/engineering/reviva-mobile-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile/engineering/reviva-light.svg" />
+    <img src="./assets/profile/engineering/reviva-dark.svg" width="100%" alt="REVIVA — Detect the shift. Restore confidence. A machine learning reliability control plane connecting drift detection, retraining, model validation, controlled promotion and rollback. Explore repository. Stack: Python, FastAPI, MLflow, Evidently, scikit-learn, PostgreSQL." />
+  </picture></a>
+  <a href="https://github.com/Alok-Yadav25/DevPilot" aria-label="DevPilot — Explore repository"><picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/profile/engineering/devpilot-mobile-light.svg" />
+    <source media="(max-width: 600px)" srcset="./assets/profile/engineering/devpilot-mobile-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile/engineering/devpilot-light.svg" />
+    <img src="./assets/profile/engineering/devpilot-dark.svg" width="420" alt="DevPilot — Debug with evidence, not assumptions. An AI-assisted Python debugging system that investigates code failures, collects test evidence and proposes patches for human review. Explore repository. Stack: Python, LangGraph, Groq." />
+  </picture></a>
+  <a href="https://github.com/Alok-Yadav25/VEIL" aria-label="VEIL — Explore repository"><picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/profile/engineering/veil-mobile-light.svg" />
+    <source media="(max-width: 600px)" srcset="./assets/profile/engineering/veil-mobile-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile/engineering/veil-light.svg" />
+    <img src="./assets/profile/engineering/veil-dark.svg" width="420" alt="VEIL — Hidden by design. A steganographic security platform that conceals encrypted information within digital images. Explore repository. Stack: Java, Spring Boot, React." />
+  </picture></a>
+  <a href="https://github.com/Alok-Yadav25/Nexus" aria-label="NEXUS — Explore repository"><picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/profile/engineering/nexus-mobile-light.svg" />
+    <source media="(max-width: 600px)" srcset="./assets/profile/engineering/nexus-mobile-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile/engineering/nexus-light.svg" />
+    <img src="./assets/profile/engineering/nexus-dark.svg" width="420" alt="NEXUS — Knowledge is more than information. It is connection. An evidence-first knowledge platform connecting topic discovery, graph-based exploration, interactive scientific models and human-reviewed AI research. Explore repository. Stack: Next.js, Spring Boot, FastAPI, LangGraph, Neo4j, Qdrant." />
+  </picture></a>
+  <a href="https://github.com/Alok-Yadav25/Pulse" aria-label="Pulse — Explore repository"><picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/profile/engineering/pulse-mobile-light.svg" />
+    <source media="(max-width: 600px)" srcset="./assets/profile/engineering/pulse-mobile-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile/engineering/pulse-light.svg" />
+    <img src="./assets/profile/engineering/pulse-dark.svg" width="420" alt="Pulse — Every signal. One extraordinary view. A website observability platform combining uptime monitoring, performance measurements, incident tracking and privacy-conscious visitor analytics. Explore repository. Stack: React, TypeScript, FastAPI, PostgreSQL." />
+  </picture></a>
+</p>
+
+<br />
+
+## Engineering philosophy
+
+<picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/profile/sections/philosophy-heading-mobile-light.svg" />
+    <source media="(max-width: 600px)" srcset="./assets/profile/sections/philosophy-heading-mobile-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile/sections/philosophy-heading-light.svg" />
+    <img src="./assets/profile/sections/philosophy-heading-dark.svg" width="100%" alt="03 / ENGINEERING PHILOSOPHY — Intelligence is only useful when it works." />
+  </picture>
+
+<picture>
+    <source media="(max-width: 1100px) and (prefers-color-scheme: light)" srcset="./assets/profile/sections/philosophy-mobile-light.svg" />
+    <source media="(max-width: 1100px)" srcset="./assets/profile/sections/philosophy-mobile-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile/sections/philosophy-light.svg" />
+    <img src="./assets/profile/sections/philosophy-dark.svg" width="100%" alt="Intelligent by design. Machine learning, agentic systems, retrieval and evidence-driven intelligence. Reliable by architecture. Thoughtful APIs, persistent systems, verification and predictable failure handling. Human by experience. Clear interfaces, accessibility and experiences that make complex technology understandable." />
+  </picture>
+
+<br />
+
+## Toolkit
+
+<picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/profile/sections/toolkit-heading-mobile-light.svg" />
+    <source media="(max-width: 600px)" srcset="./assets/profile/sections/toolkit-heading-mobile-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile/sections/toolkit-heading-light.svg" />
+    <img src="./assets/profile/sections/toolkit-heading-dark.svg" width="100%" alt="04 / TOOLKIT — Built with intent." />
+  </picture>
+
+<picture>
+    <source media="(max-width: 1100px) and (prefers-color-scheme: light)" srcset="./assets/profile/sections/toolkit-mobile-light.svg" />
+    <source media="(max-width: 1100px)" srcset="./assets/profile/sections/toolkit-mobile-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile/sections/toolkit-light.svg" />
+    <img src="./assets/profile/sections/toolkit-dark.svg" width="100%" alt="Intelligence: Python, PyTorch, scikit-learn, XGBoost, RAG, LangGraph, Groq, Computer vision. Systems: FastAPI, Spring Boot, PostgreSQL, Redis, Neo4j, Qdrant. Product: React, Next.js, TypeScript, Tailwind CSS, Motion, Three.js. Infrastructure &amp; reliability: Docker, Git, GitHub Actions, MLflow, DVC, Evidently, Automated testing." />
+  </picture>
+
+<br />
+
+## Connect
+
+<picture>
+    <source media="(max-width: 1100px) and (prefers-color-scheme: light)" srcset="./assets/profile/sections/connect-mobile-light.svg" />
+    <source media="(max-width: 1100px)" srcset="./assets/profile/sections/connect-mobile-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile/sections/connect-light.svg" />
+    <img src="./assets/profile/sections/connect-dark.svg" width="100%" alt="Let&#x27;s build what comes next. Open to AI/ML engineering opportunities, ambitious software projects and meaningful technical collaborations." />
+  </picture>
+
+<p align="center">
+  <strong><a href="https://alok-kumar-yadav-portfolio.vercel.app/">Explore my portfolio ↗</a></strong> &nbsp; | &nbsp;
+  <a href="https://linkedin.com/in/AlokYadav2500">LinkedIn ↗</a> &nbsp; | &nbsp;
+  <a href="mailto:ay252003@gmail.com">ay252003@gmail.com</a>
 </p>

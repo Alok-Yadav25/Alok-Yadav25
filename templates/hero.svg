@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="$width" height="$height" viewBox="0 0 $width $height" role="img" aria-labelledby="$id-title $id-desc">
+<title id="$id-title">$title</title><desc id="$id-desc">$description</desc>
+<defs>$defs</defs><style>$styles</style>
+$background
+$body
+</svg>

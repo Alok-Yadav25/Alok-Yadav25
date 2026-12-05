@@ -1,0 +1,173 @@
+{
+  "verificationDate": "2026-12-05",
+  "unitTests": {
+    "passed": 19,
+    "failed": 0
+  },
+  "publicLinks": [
+    {
+      "url": "https://alok-kumar-yadav-portfolio.vercel.app/",
+      "status": 200,
+      "result": "pass",
+      "attempts": 1
+    },
+    {
+      "url": "https://linkedin.com/in/AlokYadav2500",
+      "status": 200,
+      "result": "pass",
+      "attempts": 1
+    },
+    {
+      "url": "https://codeatlas-xi.vercel.app/",
+      "status": 200,
+      "result": "pass",
+      "attempts": 1
+    },
+    {
+      "url": "https://automata-sooty-one.vercel.app/",
+      "status": 200,
+      "result": "pass",
+      "attempts": 1
+    },
+    {
+      "url": "https://genesis-alpha-olive.vercel.app/",
+      "status": 200,
+      "result": "pass",
+      "attempts": 1
+    },
+    {
+      "url": "https://alok-yadav25.github.io/Reversed/",
+      "status": 200,
+      "result": "pass",
+      "attempts": 1
+    },
+    {
+      "url": "https://github.com/Alok-Yadav25/REVIVA",
+      "status": 200,
+      "result": "pass",
+      "attempts": 1
+    },
+    {
+      "url": "https://github.com/Alok-Yadav25/DevPilot",
+      "status": 200,
+      "result": "pass",
+      "attempts": 1
+    },
+    {
+      "url": "https://github.com/Alok-Yadav25/VEIL",
+      "status": 200,
+      "result": "pass",
+      "attempts": 1
+    },
+    {
+      "url": "https://github.com/Alok-Yadav25/Nexus",
+      "status": 200,
+      "result": "pass",
+      "attempts": 1
+    },
+    {
+      "url": "https://github.com/Alok-Yadav25/Pulse",
+      "status": 200,
+      "result": "pass",
+      "attempts": 1
+    }
+  ],
+  "visualMethod": "GitHub GFM API + production GitHub CSS with local asset substitution; no publication. Known native heading IDs are emulated because the API omits page permalinks.",
+  "layouts": [
+    {
+      "theme": "dark",
+      "width": 320,
+      "contentWidth": 238,
+      "overflow": false,
+      "loadedImages": 17
+    },
+    {
+      "theme": "dark",
+      "width": 375,
+      "contentWidth": 293,
+      "overflow": false,
+      "loadedImages": 17
+    },
+    {
+      "theme": "dark",
+      "width": 430,
+      "contentWidth": 348,
+      "overflow": false,
+      "loadedImages": 17
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "contentWidth": 398,
+      "overflow": false,
+      "loadedImages": 17
+    },
+    {
+      "theme": "dark",
+      "width": 1024,
+      "contentWidth": 590,
+      "overflow": false,
+      "loadedImages": 17
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "contentWidth": 846,
+      "overflow": false,
+      "loadedImages": 17
+    },
+    {
+      "theme": "light",
+      "width": 320,
+      "contentWidth": 238,
+      "overflow": false,
+      "loadedImages": 17
+    },
+    {
+      "theme": "light",
+      "width": 375,
+      "contentWidth": 293,
+      "overflow": false,
+      "loadedImages": 17
+    },
+    {
+      "theme": "light",
+      "width": 430,
+      "contentWidth": 348,
+      "overflow": false,
+      "loadedImages": 17
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "contentWidth": 398,
+      "overflow": false,
+      "loadedImages": 17
+    },
+    {
+      "theme": "light",
+      "width": 1024,
+      "contentWidth": 590,
+      "overflow": false,
+      "loadedImages": 17
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "contentWidth": 846,
+      "overflow": false,
+      "loadedImages": 17
+    }
+  ],
+  "svgFiles": 68,
+  "svgBytesAllVariants": 825139,
+  "initialDarkDesktopSvgBytes": 207626,
+  "reducedMotion": true,
+  "visualFailures": [],
+  "publication": "Not committed or pushed; explicit approval required",
+  "limitations": [
+    "Final GitHub raw-image delivery and Actions run are pending publication.",
+    "Native heading IDs are emulated in the local preview because the Markdown API omits page permalinks.",
+    "Private-source GitHub Pages eligibility for Reversed is not established."
+  ]
+}

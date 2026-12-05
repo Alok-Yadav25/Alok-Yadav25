@@ -1,0 +1,51 @@
+name: Validate profile exhibition
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - profile.config.json
+      - templates/**
+      - scripts/**
+      - tests/**
+      - assets/profile/**
+      - assets/fonts/**
+      - README.md
+      - requirements-dev.txt
+      - .github/workflows/profile-build.yml
+  pull_request:
+    paths:
+      - profile.config.json
+      - templates/**
+      - scripts/**
+      - tests/**
+      - assets/profile/**
+      - assets/fonts/**
+      - README.md
+      - requirements-dev.txt
+      - .github/workflows/profile-build.yml
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install local generation dependencies
+        run: python -m pip install -r requirements-dev.txt
+      - name: Validate configuration, assets and boundaries
+        run: python scripts/validate_assets.py
+      - name: Verify deterministic output
+        run: python scripts/generate_profile.py --check
+      - name: Run regression checks
+        run: python -m unittest discover -s tests -v
+      - name: Check public destinations with bounded requests
+        run: python scripts/validate_links.py

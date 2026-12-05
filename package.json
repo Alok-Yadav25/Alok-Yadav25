@@ -1,0 +1,8 @@
+{
+  "name": "alok-profile-exhibition-qa",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Browser verification for a generated GitHub README; no application runtime",
+  "scripts": {"test:visual": "node scripts/visual_qa.mjs"},
+  "devDependencies": {"playwright": "1.65.1"}
+}

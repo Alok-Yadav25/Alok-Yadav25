@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "identity": {
+    "name": "Alok Kumar Yadav",
+    "role": "AI/ML Engineer · Software Developer",
+    "education": "Computer Science Engineering · Artificial Intelligence and Machine Learning",
+    "eyebrow": "INDEPENDENT ENGINEERING / AI & SOFTWARE",
+    "headline": ["Intelligence,", "engineered."],
+    "support": "Building intelligent systems, reliable software and thoughtful digital products.",
+    "statement": "From intelligent models to complete software systems, I engineer technology with a focus on reliability, clarity and real-world usefulness.",
+    "introduction": "I build intelligent software where machine learning, reliable systems and thoughtful interfaces meet. My work explores AI agents, developer intelligence, machine learning reliability, knowledge systems and privacy engineering.",
+    "github": "https://github.com/Alok-Yadav25",
+    "portfolio": "https://alok-kumar-yadav-portfolio.vercel.app/",
+    "linkedin": "https://linkedin.com/in/AlokYadav2500",
+    "email": "ay252003@gmail.com"
+  },
+  "themes": {
+    "dark": {"background":"#08090D","elevated":"#12141C","surface":"#1B2035","accent":"#8B7CFF","soft":"#C4B5FD","champagne":"#D6BA8B","text":"#F4F3EF","secondary":"#A7A9B8","muted":"#777B8D","border":"#272A38"},
+    "light": {"background":"#F5F5F0","elevated":"#FFFFFF","surface":"#EAEAF2","accent":"#6354C7","soft":"#7062AE","champagne":"#80653D","text":"#191A22","secondary":"#5E6170","muted":"#777B8D","border":"#DFE0E7"}
+  },
+  "liveProducts": [
+    {"id":"codeatlas","order":1,"title":"CODEATLAS","category":"AI · Developer Intelligence","tagline":"See the architecture behind the code.","description":"An AI-powered codebase intelligence platform that transforms repositories into visual architectures, connected code graphs and evidence-grounded insights.","website":"https://codeatlas-xi.vercel.app/","technologies":["Next.js","FastAPI","LangGraph"],"palette":["#080F21","#142641","#203D62"],"accent":"#84C7F5","artwork":"code-city","asset":"codeatlas"},
+    {"id":"automata","order":2,"title":"AUTOMATA","category":"Automation · Workflow Engineering","tagline":"Complex workflows, beautifully orchestrated.","description":"A visual workflow engineering platform for designing, validating and executing connected automation processes.","website":"https://automata-sooty-one.vercel.app/","technologies":["Next.js","Java","Spring Boot"],"palette":["#100C20","#211831","#35234E"],"accent":"#B8A0EF","artwork":"workflow","asset":"automata"},
+    {"id":"genesis","order":3,"title":"GENESIS","category":"Artificial Life · Multi-Agent Simulation","tagline":"Where intelligence becomes a world.","description":"An artificial-life research platform exploring autonomous societies, agent behavior and emergent civilizations through simulation.","website":"https://genesis-alpha-olive.vercel.app/","technologies":["Python","FastAPI","React"],"palette":["#071B16","#123229","#214939"],"accent":"#96DBB1","artwork":"civilization","asset":"genesis"},
+    {"id":"reversed","order":4,"title":"Reversed","category":"AI Agents · Execution Intelligence","tagline":"Give intelligence a second chance.","description":"A time-travel debugging environment for recording, rewinding, branching and comparing AI agent executions.","website":"https://alok-yadav25.github.io/Reversed/","technologies":["Python","FastAPI","Groq"],"palette":["#0B110B","#182315","#29371D"],"accent":"#C4F36D","artwork":"timeline","asset":"reversed"}
+  ],
+  "engineeringProjects": [
+    {"id":"reviva","order":1,"title":"REVIVA","category":"MLOps · ML Reliability","tagline":"Detect the shift. Restore confidence.","description":"A machine learning reliability control plane connecting drift detection, retraining, model validation, controlled promotion and rollback.","repository":"https://github.com/Alok-Yadav25/REVIVA","technologies":["Python","FastAPI","MLflow","Evidently","scikit-learn","PostgreSQL"],"focus":["Model lifecycle","Evidence-based evaluation","Controlled promotion","Rollback"],"palette":["#1C1021","#301828","#512739"],"accent":"#F2A2BE","artwork":"reliability","asset":"reviva","featured":true},
+    {"id":"devpilot","order":2,"title":"DevPilot","category":"Agentic AI · Developer Tools","tagline":"Debug with evidence, not assumptions.","description":"An AI-assisted Python debugging system that investigates code failures, collects test evidence and proposes patches for human review.","repository":"https://github.com/Alok-Yadav25/DevPilot","technologies":["Python","LangGraph","Groq"],"focus":["Investigation","Test evidence","Human review"],"palette":["#0B1122","#17223A","#25315C"],"accent":"#A4B6FF","artwork":"debugger","asset":"devpilot"},
+    {"id":"veil","order":3,"title":"VEIL","category":"Privacy · Security Engineering","tagline":"Hidden by design.","description":"A steganographic security platform that conceals encrypted information within digital images.","repository":"https://github.com/Alok-Yadav25/VEIL","technologies":["Java","Spring Boot","React"],"focus":["Steganography","Encryption","Image processing"],"palette":["#101116","#20212A","#30303C"],"accent":"#C9CBDC","artwork":"concealment","asset":"veil"},
+    {"id":"nexus","order":4,"title":"NEXUS","category":"GraphRAG · Knowledge Intelligence","tagline":"Knowledge is more than information. It is connection.","description":"An evidence-first knowledge platform connecting topic discovery, graph-based exploration, interactive scientific models and human-reviewed AI research.","repository":"https://github.com/Alok-Yadav25/Nexus","technologies":["Next.js","Spring Boot","FastAPI","LangGraph","Neo4j","Qdrant"],"focus":["Graph retrieval","Evidence links","Scientific exploration"],"palette":["#100C25","#231B3C","#35295E"],"accent":"#D1B7FF","artwork":"knowledge","asset":"nexus"},
+    {"id":"pulse","order":5,"title":"Pulse","category":"Observability · Analytics","tagline":"Every signal. One extraordinary view.","description":"A website observability platform combining uptime monitoring, performance measurements, incident tracking and privacy-conscious visitor analytics.","repository":"https://github.com/Alok-Yadav25/Pulse","technologies":["React","TypeScript","FastAPI","PostgreSQL"],"focus":["Availability","Performance","Incidents","Privacy"],"palette":["#07191D","#0F2D34","#16434B"],"accent":"#7FDDD9","artwork":"telemetry","asset":"pulse"}
+  ],
+  "philosophy": [
+    {"title":"Intelligent by design","description":"Machine learning, agentic systems, retrieval and evidence-driven intelligence.","symbol":"neural"},
+    {"title":"Reliable by architecture","description":"Thoughtful APIs, persistent systems, verification and predictable failure handling.","symbol":"layers"},
+    {"title":"Human by experience","description":"Clear interfaces, accessibility and experiences that make complex technology understandable.","symbol":"interface"}
+  ],
+  "toolkit": [
+    {"id":"intelligence","label":"Intelligence","icon":"neural","technologies":["Python","PyTorch","scikit-learn","XGBoost","RAG","LangGraph","Groq","Computer vision"]},
+    {"id":"systems","label":"Systems","icon":"layers","technologies":["FastAPI","Spring Boot","PostgreSQL","Redis","Neo4j","Qdrant"]},
+    {"id":"product","label":"Product","icon":"interface","technologies":["React","Next.js","TypeScript","Tailwind CSS","Motion","Three.js"]},
+    {"id":"infrastructure","label":"Infrastructure & reliability","icon":"orbit","technologies":["Docker","Git","GitHub Actions","MLflow","DVC","Evidently","Automated testing"]}
+  ],
+  "closing": {"headline":"Let's build what comes next.","description":"Open to AI/ML engineering opportunities, ambitious software projects and meaningful technical collaborations."}
+}
