@@ -6,9 +6,19 @@ import xml.etree.ElementTree as ET
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'scripts'))
 from contribution_calendar import render_calendar,validate_calendar
+from refresh_contributions import calendar_window
+from datetime import datetime, timezone
 
 
 class ContributionTests(unittest.TestCase):
+    def test_refresh_includes_indian_date_before_utc_midnight(self):
+        window=calendar_window(datetime(2026,12,5,19,18,tzinfo=timezone.utc))
+        self.assertEqual('2026-12-06T23:59:59Z',window['to'])
+        self.assertEqual('2025-12-06T23:59:59Z',window['from'])
+
+    def test_refresh_before_indian_midnight(self):
+        self.assertEqual('2026-12-05T23:59:59Z',calendar_window(datetime(2026,12,5,18,0,tzinfo=timezone.utc))['to'])
+
     def calendar(self,counts):
         return {'totalContributions':sum(counts),'weeks':[{'contributionDays':[{'date':f'2026-12-{i+1:02d}','contributionCount':n} for i,n in enumerate(counts)]}]}
 

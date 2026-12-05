@@ -105,3 +105,8 @@ commits only changed calendar data and artwork. The profile-build workflow
 remains read-only. No project cards or other profile sections are refreshed by
 the calendar job. The total SVG allowance is 1.25 MiB to accommodate a fully
 active calendar; the currently generated set remains below 1 MiB.
+
+The contribution query uses an explicit date window through the owner's current
+calendar date in Asia/Kolkata. This avoids an early-morning refresh stopping at
+the previous UTC date. The schedule remains daily at 08:53 IST; this is a saved
+snapshot, not a live counter. A manual Actions dispatch can refresh it sooner.
