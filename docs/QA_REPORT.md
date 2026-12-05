@@ -81,3 +81,14 @@ has its own opaque surface and deliberate palette, preserving internal contrast.
 Reversed's private-repository Pages eligibility remains unresolved; consult the
 hosting audit before making its source private. No hosting migration is proposed
 or performed as part of this profile implementation.
+
+## Dynamic calendar update — 5 December 2026
+
+The user requested a real 3D contribution calendar at the end and authorized
+pushing it. This supersedes the original brief's removal of contribution
+visuals. A dated GitHub snapshot now drives a light/dark isometric calendar.
+The regular profile validation remains read-only; a separate explicitly
+authorized daily workflow refreshes only the calendar snapshot and two SVGs.
+Local regression coverage increases to 25 tests, including zero activity,
+actual daily counts, duplicate dates and corrupt-total rejection. The panel
+uses no source-repository metadata and exposes no credentials.

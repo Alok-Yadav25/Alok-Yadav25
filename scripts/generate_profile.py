@@ -17,6 +17,8 @@ from fontTools.pens.transformPen import TransformPen
 from fontTools.ttLib import TTFont
 from fontTools.varLib.instancer import instantiateVariableFont
 
+from contribution_calendar import render_calendar
+
 ROOT = Path(__file__).resolve().parents[1]
 ART_ROOT = Path('assets/profile')
 NS = 'http://www.w3.org/2000/svg'
@@ -429,6 +431,9 @@ class Builder:
                 for args in [('live',1,'LIVE PRODUCTS','Ideas, shipped.'),('engineering',2,'ENGINEERING SHOWCASE','Systems, in depth.'),('philosophy',3,'ENGINEERING PHILOSOPHY','Intelligence is only useful when it works.'),('toolkit',4,'TOOLKIT','Built with intent.')]:
                     self.section_heading(*args,theme,mobile)
                 self.philosophy(theme,mobile);self.toolkit(theme,mobile);self.closing(theme,mobile)
+        calendar=json.loads((ROOT/"data/contributions.json").read_text())
+        for theme in ["dark","light"]:
+            self.files[ART_ROOT/f"contributions/calendar-{theme}.svg"]=render_calendar(calendar,theme)
         self.readme()
         return self.files
 

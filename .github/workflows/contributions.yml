@@ -1,0 +1,51 @@
+name: Refresh 3D contribution calendar
+
+on:
+  schedule:
+    - cron: "23 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/refresh_contributions.py
+      - scripts/contribution_calendar.py
+      - .github/workflows/contributions.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-calendar
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+      - run: python -m pip install -r requirements-dev.txt
+      - name: Fetch actual GitHub activity
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/refresh_contributions.py
+      - name: Generate and verify calendar
+        run: |
+          python scripts/generate_profile.py
+          python scripts/validate_assets.py
+          python -m unittest discover -s tests -q
+      - name: Publish only changed calendar data and artwork
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/contributions.json assets/profile/contributions
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh actual contribution calendar [skip ci]"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

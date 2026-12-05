@@ -74,3 +74,11 @@ GitHub's account theme setting from inside an image.
 The signature orbital-node geometry repeats in the hero, small capability
 symbols, connected philosophy panel and closing. Original inline line icons
 represent engineering domains; no third-party icon set or brand mark is used.
+
+## Contribution calendar addition
+
+A green isometric activity grid now follows the closing panel, as requested
+on 5 December 2026. Dark graphite and light paper variants match the profile;
+empty days are flat tiles and actual daily counts control green column height.
+The dynamic panel displays the source date range and updates independently
+from the static exhibition. It contains no fabricated activity.

@@ -64,3 +64,12 @@ $connect
   <a href="$linkedin">LinkedIn ↗</a> &nbsp; | &nbsp;
   <a href="mailto:$email">$email</a>
 </p>
+
+<br />
+
+## Contributions calendar
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/profile/contributions/calendar-light.svg" />
+  <img src="./assets/profile/contributions/calendar-dark.svg" width="100%" alt="Dynamic 3D contribution calendar based on real GitHub activity. Each block represents one day; taller blocks show more contributions. Automatically refreshed daily." />
+</picture>

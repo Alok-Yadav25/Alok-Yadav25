@@ -5,6 +5,7 @@ on:
   push:
     branches: [main]
     paths:
+      - data/**
       - profile.config.json
       - templates/**
       - scripts/**
@@ -16,6 +17,7 @@ on:
       - .github/workflows/profile-build.yml
   pull_request:
     paths:
+      - data/**
       - profile.config.json
       - templates/**
       - scripts/**

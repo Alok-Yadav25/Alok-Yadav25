@@ -10,7 +10,7 @@ to engineering projects.
 
 `templates/readme.md` controls document structure. SVG wrapper templates are in
 `templates/`; reusable vector artwork and layout functions are in
-`scripts/generate_profile.py`. The generated README and 68 SVG variants are
+`scripts/generate_profile.py`. The generated README and 70 SVG variants are
 checked into the repository so the profile requires no live backend, paid API,
 network generation, custom secret or scheduled commit.
 
@@ -85,3 +85,23 @@ The generator and validators enforce that boundary.
 Changing repository visibility, migrating hosting, altering provider settings
 and publishing this profile are separate actions requiring explicit approval.
 Consult `docs/AUDIT.md` before changing Reversed's visibility.
+
+## Dynamic 3D contribution calendar
+
+Added at the user's request on 5 December 2026, after the Connect section.
+The dedicated `contributions.yml` workflow refreshes real activity daily at
+03:23 UTC and supports manual dispatch. The built-in repository token fetches
+the owner's contribution calendar; only dated counts are stored in
+`data/contributions.json`, with no credentials or repository names.
+
+`generate_profile.py` deterministically renders that snapshot into light/dark
+SVGs. `refresh_contributions.py` performs the authenticated network fetch.
+Every day has a tile; column height scales with its actual contribution count.
+The calendar includes its date range and totals, with a visible static fallback
+and reduced-motion support. It requires no third-party statistics service.
+
+The separately authorized refresh workflow has contents-write permission and
+commits only changed calendar data and artwork. The profile-build workflow
+remains read-only. No project cards or other profile sections are refreshed by
+the calendar job. The total SVG allowance is 1.25 MiB to accommodate a fully
+active calendar; the currently generated set remains below 1 MiB.

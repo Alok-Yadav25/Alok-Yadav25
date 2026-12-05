@@ -56,7 +56,7 @@ try{
      anchors:[...e.querySelectorAll('[id]')].map(e=>e.id)
    }));
    if(data.overflow)failures.push(`${theme}/${width}: horizontal overflow`);
-   if(data.images.length!==17)failures.push(`${theme}/${width}: image count`);
+   if(data.images.length!==18)failures.push(`${theme}/${width}: image count`);
    for(const project of [...config.liveProducts,...config.engineeringProjects]){
     const img=data.images.find(i=>i.alt.startsWith(project.title+' —'));
     if(!img||img.href!==(project.website??project.repository))failures.push(`${theme}/${width}: broken card link ${project.id}`);

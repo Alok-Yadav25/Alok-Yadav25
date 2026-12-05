@@ -65,7 +65,7 @@ def validate(root=ROOT):
     errors=[];config=json.loads((root/'profile.config.json').read_text());errors+=validate_config(config)
     readme=(root/'README.md').read_text();parser=Images();parser.feed(readme)
     if FORBIDDEN_CONTENT.search(readme):errors.append('Removed profile widget/status content found in README')
-    if len(parser.alts)!=17:errors.append(f'Expected 17 images (hero, nine cards, seven sections), found {len(parser.alts)}')
+    if len(parser.alts)!=18:errors.append(f'Expected 18 images including the contribution calendar, found {len(parser.alts)}')
     if not all(len(a.strip())>15 for a in parser.alts):errors.append('Every image needs meaningful alt text')
     for ref in parser.refs:
         if not ref.startswith('./assets/profile/') or not (root/ref).is_file():errors.append(f'Invalid local asset: {ref}')
@@ -77,9 +77,9 @@ def validate(root=ROOT):
         if '#user-content-'+anchor not in parser.links:errors.append('Missing native navigation: '+anchor)
         if not re.search(r'^## '+anchor.replace('-',' ')+r'$',readme,re.M|re.I):errors.append('Missing semantic heading: '+anchor)
     files=sorted((root/'assets/profile').rglob('*.svg'))
-    if len(files)!=68:errors.append(f'Expected 68 theme/responsive SVG assets, found {len(files)}')
+    if len(files)!=70:errors.append(f'Expected 70 theme/responsive SVG assets, found {len(files)}')
     total=sum(p.stat().st_size for p in files)
-    if total>1024*1024:errors.append(f'SVG set exceeds 1 MiB: {total}')
+    if total>1280*1024:errors.append(f'SVG set exceeds 1.25 MiB: {total}')
     global_ids=set()
     for f in files:
         raw=f.read_text()
@@ -99,7 +99,7 @@ def validate(root=ROOT):
                 if k.lower().startswith('on') or k.endswith('href'):errors.append('SVG event or external reference: '+str(f))
         if re.search(r'@import|@font-face|https?://(?!www\.w3\.org)',raw):errors.append('External SVG dependency: '+str(f))
         if re.search(r'(?<![-\w])opacity(?:\s*:\s*0\s*;|="0")',raw):errors.append('Unsafe hidden entrance fallback: '+str(f))
-        budget=150_000 if '/hero/' in str(f) else 80_000
+        budget=160_000 if '/contributions/' in str(f) else (150_000 if '/hero/' in str(f) else 80_000)
         if f.stat().st_size>budget:errors.append('Asset exceeds size budget: '+str(f))
     publishable=[root/'README.md',root/'profile.config.json',*files]
     for folder in ['docs','scripts','tests','templates','.github']:
