@@ -3,8 +3,9 @@
 Final local verification: 5 December 2026.
 
 The profile is implemented locally in `README.md`, with four live products and
-five engineering projects. No commit, push, deployment or repository visibility
-change has been performed. The previous live profile remains published.
+five engineering projects. The user approved publication on 5 December 2026. The redesign is committed
+and pushed to the profile repository. No product hosting or repository visibility
+settings were changed.
 
 ## Results
 
@@ -68,8 +69,12 @@ The browser harness uses GitHub's GFM sanitizer, production GitHub CSS and local
 asset substitution. Native heading IDs are emulated for local navigation because
 the Markdown API omits the heading permalinks added by GitHub's page renderer.
 The source uses the standard generated anchors for its plain-English headings.
-Final native navigation, raw-image delivery and the new read-only Actions
-workflow need verification after an approved publication.
+Live GitHub verification confirmed all 17 images, nine independently linked
+project cards, desktop dark and mobile light variants, and zero horizontal
+overflow. Section links target the actual `user-content-` heading IDs so native
+browser navigation works without relying on optional GitHub scripts. The
+read-only Actions workflow is validated on GitHub; see the publication record
+in `validation-results.json`.
 
 Browser preference can differ from a manually selected GitHub theme. Each SVG
 has its own opaque surface and deliberate palette, preserving internal contrast.

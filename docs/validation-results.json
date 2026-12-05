@@ -164,10 +164,22 @@
   "initialDarkDesktopSvgBytes": 207626,
   "reducedMotion": true,
   "visualFailures": [],
-  "publication": "Not committed or pushed; explicit approval required",
+  "publication": "Published to Alok-Yadav25/Alok-Yadav25 main with explicit user approval on 2026-12-05",
   "limitations": [
-    "Final GitHub raw-image delivery and Actions run are pending publication.",
-    "Native heading IDs are emulated in the local preview because the Markdown API omits page permalinks.",
-    "Private-source GitHub Pages eligibility for Reversed is not established."
-  ]
+    "Private-source GitHub Pages eligibility for Reversed is not established.",
+    "Local visual previews emulate heading IDs because the Markdown API omits page permalinks; production navigation is verified separately."
+  ],
+  "publishedChecks": {
+    "loadedImages": 17,
+    "independentProjectCards": 9,
+    "desktopDark": true,
+    "mobileLight": true,
+    "horizontalOverflow": false,
+    "nativeSectionNavigation": "Targets verified GitHub user-content heading IDs"
+  },
+  "githubActions": {
+    "conclusion": "success",
+    "url": "https://github.com/Alok-Yadav25/Alok-Yadav25/actions/runs/47483751243",
+    "validatedCommit": "c3694b9"
+  }
 }

@@ -55,17 +55,17 @@ npm run test:visual
 `visual_qa.mjs` visits the existing public profile, inserts the GitHub API's
 sanitized Markdown into the browser DOM, and substitutes local SVG responses.
 It does not change the remote profile. It checks six viewport widths, both
-browser color preferences, all card destinations, image loading, native heading
-anchors, SVG text bounds, reduced motion, ambient motion and static fallback.
+browser color preferences, all card destinations, image loading, heading anchor structure, SVG text bounds, reduced motion, ambient motion and static fallback.
 
 The script writes `.local/preview.html`, a standalone local review page with a
 local snapshot of GitHub's styles. Open that file for a clickable preview. QA
 reports and the full screenshot matrix stay under ignored `.local/qa`.
 Selected before/after captures are in `docs/previews`.
 
-The preview uses GitHub's real GFM sanitizer and production CSS, but local
-asset substitution cannot prove final production raw-image delivery. Check the
-published profile after an explicitly approved push.
+The preview uses GitHub's real GFM sanitizer and production CSS. Its heading IDs
+are emulated because the Markdown API omits page permalinks. Published section
+links use the actual `user-content-` heading IDs. Check live navigation and
+raw-image delivery after future profile changes.
 
 ## Automation
 
@@ -73,8 +73,7 @@ published profile after an explicitly approved push.
 manual dispatch. It has `contents: read`, performs no commit or push, and does
 not require custom secrets. It checks configuration, generated output, SVGs,
 privacy boundaries, regression tests and public links. There is no schedule and
-no contribution tracking. The workflow has been prepared locally; it cannot be
-run on GitHub until the user approves publication.
+no contribution tracking. The workflow is published and runs on relevant pushes or manual dispatch.
 
 ## Deployment-only sources
 

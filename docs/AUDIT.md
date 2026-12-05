@@ -93,6 +93,7 @@ invalidate its text contrast. There is no supported way for an embedded SVG to
 read GitHub's account theme selection.
 
 Testing uses GitHub's sanitized GFM API output, production GitHub CSS and local
-SVG response substitution. The redesigned files have not been published.
-Final production delivery and a live GitHub Actions run remain unverified until
-the user explicitly approves committing and pushing the redesign.
+SVG response substitution. Publication was explicitly approved on 5 December 2026. The files are now
+committed and pushed. Live image delivery, responsive source selection and
+section navigation were checked on GitHub. The validation workflow runs with
+read-only repository permissions. See `QA_REPORT.md` for final results.
